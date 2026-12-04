@@ -8,7 +8,7 @@
 <meta name="author" content="Himal Subedi">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://himalsubedi.vercel.app/">
-<meta name="theme-color" content="#0B0B0C">
+<meta name="theme-color" content="#F6F3EC">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Himal Subedi">
 <meta property="og:locale" content="en_US">
@@ -63,243 +63,194 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter+Tight:wght@300..600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
 
-<header class="nav">
-  <div class="shell">
-    <div class="nav-inner">
-      <a class="brand" href="index.html"><span class="brand-mark">H</span> Himal.dev</a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="index.html" aria-current="page">Home</a>
-        <a href="about.html">About</a>
-        <a href="projects.html">Projects</a>
-        <a href="contact.html">Contact</a>
-      </nav>
-      <div class="nav-right">
-        <a class="nav-cta" href="contact.html">Let's talk</a>
-        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span></button>
-      </div>
-    </div>
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-name">Himal Subedi</span>
+      <span class="brand-loc">Kathmandu, Nepal</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span></button>
   </div>
 </header>
 
-<div class="mobile-menu" id="mobileMenu">
-  <a href="index.html"><i>01</i> Home</a>
-  <a href="about.html"><i>02</i> About</a>
-  <a href="projects.html"><i>03</i> Projects</a>
-  <a href="contact.html"><i>04</i> Contact</a>
-  <div class="mm-foot">Kathmandu, Nepal · himalsubedi4471@gmail.com</div>
-</div>
+<nav class="mobile-nav" id="mobileMenu" aria-label="Mobile">
+  <div class="shell">
+    <a href="index.html">Home <span>01</span></a>
+    <a href="about.html">About <span>02</span></a>
+    <a href="projects.html">Projects <span>03</span></a>
+    <a href="contact.html">Contact <span>04</span></a>
+    <div class="mobile-foot">himalsubedi4471@gmail.com</div>
+  </div>
+</nav>
 
 <main>
 
-  <!-- ============ HERO ============ -->
   <section class="hero">
     <div class="shell hero-grid">
       <div>
-        <div class="eyebrow hero-eyebrow">
-          <span class="live"><i></i> Available for work</span>
-          &nbsp; Kathmandu, Nepal
-        </div>
-
-        <h1 class="hero-title">
-          <span class="line">Himal Subedi</span>
-          <span class="line">builds <em>mobile&nbsp;&amp;&nbsp;web</em></span>
-          <span class="line outline">products end to end.</span>
-        </h1>
-
-        <p class="hero-pitch">
-          <b>Flutter &amp; full stack developer</b> crafting scalable cross-platform apps and secure
-          backend systems — from RESTful APIs and role-based access control to polished,
-          production-ready interfaces.
+        <p class="kicker">Mobile · Web · Backend</p>
+        <h1>Himal Subedi</h1>
+        <p class="standfirst">Flutter developer in Kathmandu. I build mobile apps and the Spring Boot services they run on.</p>
+        <p class="hero-body">
+          I work on production products at Kritim Mind Technologies: cross-platform Flutter apps, REST APIs,
+          JWT authentication and role-based access control. Most of my time goes into the parts that are easy
+          to get wrong — data models, permissions, and the interface work that sits on top of them.
         </p>
-
-        <div class="hero-actions">
-          <a class="btn btn-lime" href="projects.html">
-            View projects
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-          <a class="btn btn-ghost" href="contact.html">Get in touch</a>
-        </div>
-
-        <div class="hero-role">
-          <span class="bar-line"></span>
-          <span>Right now —</span>
-          <span id="typed">Flutter Developer</span><span class="caret" aria-hidden="true"></span>
+        <div class="hero-links">
+          <a class="link-strong" href="projects.html">Selected work <span aria-hidden="true">→</span></a>
+          <a class="link-plain" href="mailto:himalsubedi4471@gmail.com">himalsubedi4471@gmail.com</a>
         </div>
       </div>
 
-      <div class="hero-portrait">
-        <div class="portrait-glow" aria-hidden="true"></div>
-
-        <figure class="portrait-frame">
-          <div class="portrait-img">
-            <img src="assets/photo.jpg" width="700" height="700" alt="Portrait of Himal Subedi">
-          </div>
-          <figcaption class="portrait-caption">
-            <span class="pc-name">Himal Subedi</span>
-            <span class="pc-role"><b>Flutter · Spring Boot</b>RESTful APIs · RBAC</span>
-          </figcaption>
-        </figure>
-
-        <div class="chip chip-1"><i></i> Flutter</div>
-        <div class="chip chip-2"><i></i> Spring Boot</div>
-
-        <div class="spin-badge" aria-hidden="true">
-          <svg viewBox="0 0 120 120">
-            <defs>
-              <path id="badgePath" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/>
-            </defs>
-            <text><textPath href="#badgePath" startOffset="0">Open to work · Available 2026 ·</textPath></text>
-          </svg>
-          <span class="sb-core">↗</span>
-        </div>
-      </div>
+      <figure class="portrait">
+        <img src="assets/photo.jpg" width="700" height="700" alt="Portrait of Himal Subedi">
+        <figcaption>Himal Subedi<br>Jorpati, Kathmandu — NPT, UTC +5:45</figcaption>
+      </figure>
     </div>
   </section>
 
-  <!-- ============ TICKER ============ -->
-  <div class="ticker" aria-hidden="true">
-    <div class="ticker-track">
-      <div class="ticker-group">
-        <span>Flutter</span><span>Spring Boot</span><span>Java</span><span>REST APIs</span><span>MySQL</span><span>Firebase</span><span>Python</span><span>Django</span><span>Git</span><span>RBAC</span>
+  <div class="shell">
+    <div class="meta-strip">
+      <div>
+        <p class="meta-label">Currently</p>
+        <p class="meta-value">Mobile application developer<br>Kritim Mind Technologies</p>
       </div>
-      <div class="ticker-group">
-        <span>Flutter</span><span>Spring Boot</span><span>Java</span><span>REST APIs</span><span>MySQL</span><span>Firebase</span><span>Python</span><span>Django</span><span>Git</span><span>RBAC</span>
+      <div>
+        <p class="meta-label">Working in</p>
+        <p class="meta-value">Flutter, Dart, Java<br>Spring Boot, MySQL</p>
+      </div>
+      <div>
+        <p class="meta-label">Open to</p>
+        <p class="meta-value">Full-time and contract roles<br>Mobile, backend or both</p>
       </div>
     </div>
   </div>
 
-  <!-- ============ SELECTED WORK ============ -->
   <section class="section">
     <div class="shell">
-      <div class="section-head reveal">
-        <div class="sh-text">
-          <div class="eyebrow">Selected work</div>
-          <h2>Shipped things that <em>actually run.</em></h2>
-          <p class="sub">Production apps across education, home services and mobile utilities — each with its own backend, auth model and real users.</p>
+      <div class="section-head">
+        <div>
+          <span class="section-num">01</span>
+          <h2>Selected work</h2>
         </div>
-        <a class="arrow-link sh-side" href="projects.html">All projects →</a>
+        <p class="section-note">Four systems with real users. Three of them still run today.</p>
       </div>
 
-      <div class="work-grid">
-        <article class="work-card reveal">
-          <div class="work-top">
-            <span class="work-idx">01 / Platform</span>
-            <span class="work-glyph">KG</span>
+      <div class="work-list">
+        <article class="work-row">
+          <span class="work-num">01</span>
+          <div>
+            <h3><a href="https://kritimguru.com/" target="_blank" rel="noopener">Kritim Guru<span class="ext" aria-hidden="true">↗</span></a></h3>
+            <p>Entrance preparation platform for students, instructors and administrators. Mock tests, performance analytics and learning material in one place, with three separate permission levels behind a single API.</p>
           </div>
-          <h3 class="work-title">Kritim Guru</h3>
-          <div class="work-tagline">Entrance preparation platform</div>
-          <p class="work-desc">An exam-prep platform built with Flutter and Spring Boot, serving students, instructors and administrators through one connected system.</p>
-          <div class="work-foot">
-            <div class="tags"><span>Flutter</span><span>Spring Boot</span><span>REST API</span><span>RBAC</span></div>
-            <a class="work-link" href="https://kritimguru.com/" target="_blank" rel="noopener">Visit
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </a>
+          <div class="work-meta">
+            <span>Flutter</span>
+            <span>Spring Boot</span>
+            <span>REST API · RBAC</span>
+            <a class="work-link" href="https://kritimguru.com/" target="_blank" rel="noopener">kritimguru.com ↗</a>
           </div>
         </article>
 
-        <article class="work-card reveal d1">
-          <div class="work-top">
-            <span class="work-idx">02 / Marketplace</span>
-            <span class="work-glyph">HG</span>
+        <article class="work-row">
+          <span class="work-num">02</span>
+          <div>
+            <h3><a href="https://github.com/Bhuban-tech/HGS-Frontend/tree/hgs-frontend/FrontEnd" target="_blank" rel="noopener">Hamro Ghar Sewa<span class="ext" aria-hidden="true">↗</span></a></h3>
+            <p>Home service booking platform connecting customers with verified providers, from cleaning to repairs. Booking flow, provider onboarding and service categories, built for a growing catalogue.</p>
           </div>
-          <h3 class="work-title">Hamro Ghar Sewa</h3>
-          <div class="work-tagline">Home service booking platform</div>
-          <p class="work-desc">Connecting customers with verified home-service providers, from cleaning to repairs — built for reliability at scale.</p>
-          <div class="work-foot">
-            <div class="tags"><span>Flutter</span><span>Spring Boot</span><span>MySQL</span><span>Auth</span></div>
-            <a class="work-link" href="https://github.com/Bhuban-tech/HGS-Frontend/tree/hgs-frontend/FrontEnd" target="_blank" rel="noopener">GitHub
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </a>
+          <div class="work-meta">
+            <span>Flutter</span>
+            <span>Spring Boot · MySQL</span>
+            <a class="work-link" href="https://github.com/Bhuban-tech/HGS-Frontend/tree/hgs-frontend/FrontEnd" target="_blank" rel="noopener">Source ↗</a>
           </div>
         </article>
 
-        <article class="work-card reveal">
-          <div class="work-top">
-            <span class="work-idx">03 / Utility</span>
-            <span class="work-glyph">QR</span>
+        <article class="work-row">
+          <span class="work-num">03</span>
+          <div>
+            <h3><a href="https://kritimmind.com/" target="_blank" rel="noopener">Kritim Mind website<span class="ext" aria-hidden="true">↗</span></a></h3>
+            <p>The company's own web presence. I built the backend services and content management that keep the marketing pages current without a developer in the loop.</p>
           </div>
-          <h3 class="work-title">QrCode Master</h3>
-          <div class="work-tagline">Flutter · QR utility app</div>
-          <p class="work-desc">A cross-platform Flutter app for generating and scanning QR codes, with a clean native feel on mobile, web and desktop.</p>
-          <div class="work-foot">
-            <div class="tags"><span>Flutter</span><span>Dart</span><span>Cross-platform</span></div>
-            <a class="work-link" href="https://github.com/himalsubedi4471/QrCode-Master" target="_blank" rel="noopener">GitHub
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </a>
+          <div class="work-meta">
+            <span>Spring Boot</span>
+            <span>REST API · CMS</span>
+            <a class="work-link" href="https://kritimmind.com/" target="_blank" rel="noopener">kritimmind.com ↗</a>
           </div>
         </article>
 
-        <article class="work-card reveal d1">
-          <div class="work-top">
-            <span class="work-idx">04 / Case study</span>
-            <span class="work-glyph">→</span>
+        <article class="work-row">
+          <span class="work-num">04</span>
+          <div>
+            <h3><a href="https://github.com/himalsubedi4471/QrCode-Master" target="_blank" rel="noopener">QrCode Master<span class="ext" aria-hidden="true">↗</span></a></h3>
+            <p>A small Flutter utility for generating and scanning QR codes, shipped to mobile, web and desktop from one codebase. Mostly an exercise in keeping a single interface native on four platforms.</p>
           </div>
-          <h3 class="work-title">How I build</h3>
-          <div class="work-tagline">Process, not just output</div>
-          <p class="work-desc">Clean architecture, thoughtful database design and Agile delivery. One Flutter codebase where it fits, a Spring Boot API where it has to hold weight.</p>
-          <div class="work-foot">
-            <div class="tags"><span>Architecture</span><span>API design</span><span>Agile</span></div>
-            <a class="work-link" href="about.html">The details
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </a>
+          <div class="work-meta">
+            <span>Flutter</span>
+            <span>Dart · cross-platform</span>
+            <a class="work-link" href="https://github.com/himalsubedi4471/QrCode-Master" target="_blank" rel="noopener">Source ↗</a>
           </div>
         </article>
       </div>
+
+      <p style="margin-top:22px"><a class="link-strong" href="projects.html">All projects, including the machine-learning one <span aria-hidden="true">→</span></a></p>
     </div>
   </section>
 
-  <!-- ============ ABOUT TEASER ============ -->
-  <section class="section theme-light">
+  <section class="band section">
     <div class="shell">
-      <div class="section-head reveal">
-        <div class="sh-text">
-          <div class="eyebrow">Profile</div>
-          <h2>Engineering that feels <em>effortless.</em></h2>
+      <div class="section-head" style="border-bottom-color:var(--rule)">
+        <div>
+          <span class="section-num">02</span>
+          <h2>How I work</h2>
         </div>
+        <p class="section-note">Mostly the same few habits, applied consistently.</p>
       </div>
 
-      <div class="about-split">
-        <div class="about-copy reveal">
-          <p class="big-lead">I'm a Flutter &amp; full stack developer with hands-on experience building scalable mobile and web applications.</p>
-          <p>I design RESTful APIs, implement secure authentication and build role-based access control for real-world, production-grade products. Clean architecture matters as much as clean code — thoughtful database design, readable structure, Agile workflows.</p>
-          <p>What drives me is turning an idea into a smooth, reliable experience: an app that feels fast, a backend that doesn't break under pressure, and a product that genuinely makes someone's day easier.</p>
-          <a class="arrow-link" href="about.html">More about me →</a>
+      <div class="split">
+        <div class="prose">
+          <p class="lead">I'd rather understand the data model first and write the screen second.</p>
+          <p>That order shows up in the work: permission rules decided before the UI, API shapes agreed before the Flutter side is wired up, and a database schema I can explain out loud a month later.</p>
+          <p>I've been at Kritim Mind Technologies since June 2025, working across mobile, backend and the deployment steps in between. I'm finishing a BCA at Aadim National College alongside it.</p>
+          <p class="split-link"><a class="link-strong" href="about.html">More about me <span aria-hidden="true">→</span></a></p>
         </div>
 
-        <div class="fact-card reveal d1">
-          <div class="fc-head"><span>Quick facts</span><span>2026</span></div>
-          <ul class="fact-list">
-            <li><span>Location</span><span>Jorpati, Kathmandu</span></li>
-            <li><span>Current role</span><span>Mobile App Developer</span></li>
-            <li><span>Company</span><span>Kritim Mind Technologies</span></li>
-            <li><span>Studying</span><span>BCA — Aadim National College</span></li>
-            <li><span>Languages</span><span>Nepali · Hindi · English</span></li>
-            <li><span>Email</span><span><a href="mailto:himalsubedi4471@gmail.com">himalsubedi4471@gmail.com</a></span></li>
-          </ul>
-        </div>
+        <dl class="defs">
+          <div class="def"><dt>Based in</dt><dd>Jorpati, Kathmandu</dd></div>
+          <div class="def"><dt>Role</dt><dd>Mobile application developer</dd></div>
+          <div class="def"><dt>Studying</dt><dd>BCA, Aadim National College</dd></div>
+          <div class="def"><dt>Languages</dt><dd>Nepali, Hindi, English</dd></div>
+          <div class="def"><dt>Email</dt><dd><a href="mailto:himalsubedi4471@gmail.com">himalsubedi4471@gmail.com</a></dd></div>
+        </dl>
       </div>
     </div>
   </section>
 
-  <!-- ============ CTA ============ -->
-  <section class="cta-band">
-    <div class="shell cta-grid">
-      <div class="reveal">
-        <h2>Let's build something <em>together.</em></h2>
-        <p>Open to Flutter, full-stack and backend engineering opportunities — or just a good conversation about products worth building.</p>
+  <section class="band-ink">
+    <div class="shell band-grid">
+      <div>
+        <h2>Looking for a Flutter or backend developer?</h2>
+        <p>I'm open to full-time and contract work on mobile and backend products. Email is the fastest way to reach me.</p>
       </div>
-      <div class="cta-actions reveal d1">
-        <a class="cta-mail" href="mailto:himalsubedi4471@gmail.com">himalsubedi4471@gmail.com</a>
-        <a class="btn btn-ink" href="contact.html">
-          Start a conversation
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
-        </a>
-        <span class="cta-note">Replies within a day · Kathmandu, NPT</span>
+      <div>
+        <div class="band-actions">
+          <a class="band-mail" href="mailto:himalsubedi4471@gmail.com">himalsubedi4471@gmail.com</a>
+          <div class="band-links">
+            <a href="contact.html">Contact page</a>
+            <a href="https://github.com/himalsubedi4471" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/himal-subedi-249886353" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+          <span class="band-note">Kathmandu, NPT · UTC +5:45</span>
+        </div>
       </div>
     </div>
   </section>
@@ -307,21 +258,15 @@
 </main>
 
 <footer class="footer">
-  <div class="shell">
-    <div class="footer-top">
-      <a class="brand" href="index.html"><span class="brand-mark">H</span> Himal.dev</a>
-      <nav class="footer-links" aria-label="Footer">
-        <a href="about.html">About</a>
-        <a href="projects.html">Projects</a>
-        <a href="contact.html">Contact</a>
-        <a href="https://github.com/himalsubedi4471" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.linkedin.com/in/himal-subedi-249886353" target="_blank" rel="noopener">LinkedIn</a>
-      </nav>
-    </div>
-    <div class="footer-bottom">
-      <span>© <span data-year>2026</span> Himal Subedi. Built by hand.</span>
-      <span class="fb-status"><i></i> Open to opportunities</span>
-    </div>
+  <div class="shell footer-inner">
+    <span class="footer-copy">© <span data-year>2026</span> Himal Subedi</span>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+      <a href="https://github.com/himalsubedi4471" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/himal-subedi-249886353" target="_blank" rel="noopener">LinkedIn</a>
+    </nav>
   </div>
 </footer>
 

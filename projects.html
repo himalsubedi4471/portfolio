@@ -8,7 +8,7 @@
 <meta name="author" content="Himal Subedi">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://himalsubedi.vercel.app/projects.html">
-<meta name="theme-color" content="#0B0B0C">
+<meta name="theme-color" content="#F6F3EC">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Himal Subedi">
 <meta property="og:locale" content="en_US">
@@ -28,174 +28,137 @@
 <link rel="apple-touch-icon" href="/assets/photo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter+Tight:wght@300..600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
 
-<header class="nav">
-  <div class="shell">
-    <div class="nav-inner">
-      <a class="brand" href="index.html"><span class="brand-mark">H</span> Himal.dev</a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="projects.html" aria-current="page">Projects</a>
-        <a href="contact.html">Contact</a>
-      </nav>
-      <div class="nav-right">
-        <a class="nav-cta" href="contact.html">Let's talk</a>
-        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span></button>
-      </div>
-    </div>
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-name">Himal Subedi</span>
+      <span class="brand-loc">Kathmandu, Nepal</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span></button>
   </div>
 </header>
 
-<div class="mobile-menu" id="mobileMenu">
-  <a href="index.html"><i>01</i> Home</a>
-  <a href="about.html"><i>02</i> About</a>
-  <a href="projects.html"><i>03</i> Projects</a>
-  <a href="contact.html"><i>04</i> Contact</a>
-  <div class="mm-foot">Kathmandu, Nepal · himalsubedi4471@gmail.com</div>
-</div>
+<nav class="mobile-nav" id="mobileMenu" aria-label="Mobile">
+  <div class="shell">
+    <a href="index.html">Home <span>01</span></a>
+    <a href="about.html">About <span>02</span></a>
+    <a href="projects.html">Projects <span>03</span></a>
+    <a href="contact.html">Contact <span>04</span></a>
+    <div class="mobile-foot">himalsubedi4471@gmail.com</div>
+  </div>
+</nav>
 
 <main>
 
   <section class="page-head">
     <div class="shell">
-      <div class="eyebrow reveal">Selected work</div>
-      <h1 class="reveal d1">Things I've <em>built and shipped.</em></h1>
-      <p class="ph-sub reveal d2">Five projects — platforms with real users, a utility app, and a machine-learning experiment that made it to a working prediction form.</p>
-      <div class="ph-meta reveal d3">
-        <span class="pill">5 projects</span>
-        <span class="pill">Flutter · Spring Boot</span>
-        <span class="pill">Python · Django</span>
+      <p class="kicker">Projects</p>
+      <h1>Selected projects</h1>
+      <p class="standfirst">Five things I have built, in the order I would talk about them.</p>
+      <div class="page-meta">
+        <span>5 projects</span>
+        <span>Flutter · Spring Boot</span>
+        <span>Python · Django</span>
       </div>
     </div>
   </section>
 
-  <section class="section">
+  <section class="section section--tight">
     <div class="shell">
-      <div class="work-grid">
+      <div class="work-list">
 
-        <article class="work-card reveal">
-          <div class="work-top">
-            <span class="work-idx">01 / Platform</span>
-            <span class="work-glyph">KG</span>
+        <article class="work-row">
+          <span class="work-num">01</span>
+          <div>
+            <h3><a href="https://kritimguru.com/" target="_blank" rel="noopener">Kritim Guru<span class="ext" aria-hidden="true">↗</span></a></h3>
+            <p>Entrance preparation platform used by students, instructors and administrators. Students take mock tests and track performance, instructors publish material, admins manage all of it.</p>
+            <p style="margin-top:8px">Three user types, one API: authentication, permissions and result processing were the hard parts, not the screens.</p>
           </div>
-          <h3 class="work-title">Kritim Guru</h3>
-          <div class="work-tagline">Entrance preparation platform</div>
-          <p class="work-desc">A comprehensive exam-prep platform built with Flutter and Spring Boot, serving students, instructors and administrators through one connected system.</p>
-          <ul class="work-points">
-            <li>Secure authentication and role management across three user types.</li>
-            <li>Mock tests, performance analytics and learning materials in one place.</li>
-            <li>Real-time result processing via custom REST APIs.</li>
-          </ul>
-          <div class="work-foot">
-            <div class="tags"><span>Flutter</span><span>Spring Boot</span><span>REST API</span><span>RBAC</span></div>
-            <a class="work-link" href="https://kritimguru.com/" target="_blank" rel="noopener">Visit
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </a>
+          <div class="work-meta">
+            <span>Flutter</span>
+            <span>Spring Boot</span>
+            <span>REST API · RBAC</span>
+            <a class="work-link" href="https://kritimguru.com/" target="_blank" rel="noopener">kritimguru.com ↗</a>
           </div>
         </article>
 
-        <article class="work-card reveal d1">
-          <div class="work-top">
-            <span class="work-idx">02 / Marketplace</span>
-            <span class="work-glyph">HG</span>
+        <article class="work-row">
+          <span class="work-num">02</span>
+          <div>
+            <h3><a href="https://github.com/Bhuban-tech/HGS-Frontend/tree/hgs-frontend/FrontEnd" target="_blank" rel="noopener">Hamro Ghar Sewa<span class="ext" aria-hidden="true">↗</span></a></h3>
+            <p>Home service booking platform that connects customers with verified providers, from cleaning to repairs.</p>
+            <p style="margin-top:8px">I worked on the booking flow, provider onboarding and service categorisation, with an eye on API and database performance as the catalogue grew.</p>
           </div>
-          <h3 class="work-title">Hamro Ghar Sewa</h3>
-          <div class="work-tagline">Home service booking platform</div>
-          <p class="work-desc">A service-booking platform connecting customers with verified home-service providers, from cleaning to repairs — built for reliability at scale.</p>
-          <ul class="work-points">
-            <li>Mobile interface in Flutter, backend services in Spring Boot.</li>
-            <li>End-to-end booking management, authentication and provider onboarding.</li>
-            <li>Service categorization with optimized API and database performance.</li>
-          </ul>
-          <div class="work-foot">
-            <div class="tags"><span>Flutter</span><span>Spring Boot</span><span>MySQL</span><span>Auth</span></div>
-            <a class="work-link" href="https://github.com/Bhuban-tech/HGS-Frontend/tree/hgs-frontend/FrontEnd" target="_blank" rel="noopener">GitHub
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </a>
+          <div class="work-meta">
+            <span>Flutter</span>
+            <span>Spring Boot · MySQL</span>
+            <a class="work-link" href="https://github.com/Bhuban-tech/HGS-Frontend/tree/hgs-frontend/FrontEnd" target="_blank" rel="noopener">Source ↗</a>
           </div>
         </article>
 
-        <article class="work-card reveal">
-          <div class="work-top">
-            <span class="work-idx">03 / Corporate</span>
-            <span class="work-glyph">KM</span>
+        <article class="work-row">
+          <span class="work-num">03</span>
+          <div>
+            <h3><a href="https://kritimmind.com/" target="_blank" rel="noopener">Kritim Mind website<span class="ext" aria-hidden="true">↗</span></a></h3>
+            <p>The company's web presence and the content management behind it.</p>
+            <p style="margin-top:8px">Spring Boot services and REST APIs, wired into a responsive frontend so the site can be updated without a rebuild.</p>
           </div>
-          <h3 class="work-title">Kritim Mind — Website</h3>
-          <div class="work-tagline">Corporate web platform</div>
-          <p class="work-desc">The company's own web presence — backend services and content management built to keep the marketing site fast, flexible and easy to update.</p>
-          <ul class="work-points">
-            <li>Backend services and REST APIs built with Spring Boot.</li>
-            <li>Integrated frontend components with clean API communication.</li>
-            <li>Content management features behind a fully responsive UI.</li>
-          </ul>
-          <div class="work-foot">
-            <div class="tags"><span>Spring Boot</span><span>REST API</span><span>CMS</span></div>
-            <a class="work-link" href="https://kritimmind.com/" target="_blank" rel="noopener">Visit
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </a>
+          <div class="work-meta">
+            <span>Spring Boot</span>
+            <span>REST API · CMS</span>
+            <a class="work-link" href="https://kritimmind.com/" target="_blank" rel="noopener">kritimmind.com ↗</a>
           </div>
         </article>
 
-        <article class="work-card reveal d1">
-          <div class="work-top">
-            <span class="work-idx">04 / Utility</span>
-            <span class="work-glyph">QR</span>
+        <article class="work-row">
+          <span class="work-num">04</span>
+          <div>
+            <h3><a href="https://github.com/himalsubedi4471/QrCode-Master" target="_blank" rel="noopener">QrCode Master<span class="ext" aria-hidden="true">↗</span></a></h3>
+            <p>A QR utility for generating and scanning codes, running on Android, iOS, web and desktop from a single Flutter codebase.</p>
+            <p style="margin-top:8px">Camera scanning with immediate feedback, on-device generation, and a layout that stays usable on every target.</p>
           </div>
-          <h3 class="work-title">QrCode Master</h3>
-          <div class="work-tagline">Flutter · QR utility app</div>
-          <p class="work-desc">A cross-platform Flutter app for generating and scanning QR codes, built with a clean, native feel across mobile, web and desktop.</p>
-          <ul class="work-points">
-            <li>Fast, camera-based QR scanning with instant feedback.</li>
-            <li>On-device QR code generation for text, links and data.</li>
-            <li>Single Flutter codebase targeting Android, iOS, web and desktop.</li>
-          </ul>
-          <div class="work-foot">
-            <div class="tags"><span>Flutter</span><span>Dart</span><span>Cross-platform</span></div>
-            <a class="work-link" href="https://github.com/himalsubedi4471/QrCode-Master" target="_blank" rel="noopener">GitHub
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </a>
+          <div class="work-meta">
+            <span>Flutter</span>
+            <span>Dart · cross-platform</span>
+            <a class="work-link" href="https://github.com/himalsubedi4471/QrCode-Master" target="_blank" rel="noopener">Source ↗</a>
           </div>
         </article>
 
-        <article class="work-card reveal">
-          <div class="work-top">
-            <span class="work-idx">05 / Machine learning</span>
-            <span class="work-glyph">LC</span>
+        <article class="work-row">
+          <span class="work-num">05</span>
+          <div>
+            <h3><a href="https://github.com/himalsubedi4471/lung_cancer_django_project" target="_blank" rel="noopener">Lung cancer risk predictor<span class="ext" aria-hidden="true">↗</span></a></h3>
+            <p>A Django app wrapping a trained classification model. You enter symptom and lifestyle data and get a risk estimate back.</p>
+            <p style="margin-top:8px">The useful part was the pipeline: training script, saved model, form input and a deployment that collects static files and runs under Gunicorn.</p>
           </div>
-          <h3 class="work-title">Lung Cancer Risk Predictor</h3>
-          <div class="work-tagline">Django · machine learning</div>
-          <p class="work-desc">A Django web app that wraps a trained classification model, letting users enter symptom and lifestyle data to get an instant risk prediction.</p>
-          <ul class="work-points">
-            <li>End-to-end pipeline: model training script through to a deployed prediction form.</li>
-            <li>Form-based input covering lifestyle and symptom features from real survey data.</li>
-            <li>Production-ready settings with static file collection and Gunicorn deployment.</li>
-          </ul>
-          <div class="work-foot">
-            <div class="tags"><span>Python</span><span>Django</span><span>Scikit-learn</span></div>
-            <a class="work-link" href="https://github.com/himalsubedi4471/lung_cancer_django_project" target="_blank" rel="noopener">GitHub
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </a>
+          <div class="work-meta">
+            <span>Python</span>
+            <span>Django · scikit-learn</span>
+            <a class="work-link" href="https://github.com/himalsubedi4471/lung_cancer_django_project" target="_blank" rel="noopener">Source ↗</a>
           </div>
         </article>
 
-        <article class="work-card reveal d1">
-          <div class="work-top">
-            <span class="work-idx">More</span>
-            <span class="work-glyph">→</span>
+        <article class="work-row">
+          <span class="work-num">—</span>
+          <div>
+            <h3><a href="https://github.com/himalsubedi4471" target="_blank" rel="noopener">Everything else<span class="ext" aria-hidden="true">↗</span></a></h3>
+            <p>Smaller experiments, practice problems and half-finished ideas. They live on GitHub rather than on this page.</p>
           </div>
-          <h3 class="work-title">Everything else</h3>
-          <div class="work-tagline">Experiments &amp; side builds</div>
-          <p class="work-desc">Smaller experiments, practice projects and the odd algorithm rabbit hole — all of it lives on GitHub.</p>
-          <div class="work-foot">
-            <div class="tags"><span>GitHub</span><span>DSA</span><span>Experiments</span></div>
-            <a class="work-link" href="https://github.com/himalsubedi4471" target="_blank" rel="noopener">github.com/himalsubedi4471
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </a>
+          <div class="work-meta">
+            <span>GitHub</span>
+            <span>Practice · experiments</span>
+            <a class="work-link" href="https://github.com/himalsubedi4471" target="_blank" rel="noopener">GitHub ↗</a>
           </div>
         </article>
 
@@ -203,18 +166,21 @@
     </div>
   </section>
 
-  <section class="cta-band">
-    <div class="shell cta-grid">
-      <div class="reveal">
-        <h2>Have something <em>in mind?</em></h2>
-        <p>Whether it's a Flutter app, a Spring Boot API or both, I'd be glad to hear what you're building.</p>
+  <section class="band-ink">
+    <div class="shell band-grid">
+      <div>
+        <h2>Want the longer version of any of these?</h2>
+        <p>I can walk through the schema, the permission model or the API design on a call.</p>
       </div>
-      <div class="cta-actions reveal d1">
-        <a class="cta-mail" href="mailto:himalsubedi4471@gmail.com">himalsubedi4471@gmail.com</a>
-        <a class="btn btn-ink" href="contact.html">Get in touch
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
-        </a>
-        <span class="cta-note">Replies within a day · Kathmandu, NPT</span>
+      <div>
+        <div class="band-actions">
+          <a class="band-mail" href="mailto:himalsubedi4471@gmail.com">himalsubedi4471@gmail.com</a>
+          <div class="band-links">
+            <a href="contact.html">Contact page</a>
+            <a href="https://github.com/himalsubedi4471" target="_blank" rel="noopener">GitHub</a>
+          </div>
+          <span class="band-note">Kathmandu, NPT · UTC +5:45</span>
+        </div>
       </div>
     </div>
   </section>
@@ -222,21 +188,15 @@
 </main>
 
 <footer class="footer">
-  <div class="shell">
-    <div class="footer-top">
-      <a class="brand" href="index.html"><span class="brand-mark">H</span> Himal.dev</a>
-      <nav class="footer-links" aria-label="Footer">
-        <a href="about.html">About</a>
-        <a href="projects.html">Projects</a>
-        <a href="contact.html">Contact</a>
-        <a href="https://github.com/himalsubedi4471" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.linkedin.com/in/himal-subedi-249886353" target="_blank" rel="noopener">LinkedIn</a>
-      </nav>
-    </div>
-    <div class="footer-bottom">
-      <span>© <span data-year>2026</span> Himal Subedi. Built by hand.</span>
-      <span class="fb-status"><i></i> Open to opportunities</span>
-    </div>
+  <div class="shell footer-inner">
+    <span class="footer-copy">© <span data-year>2026</span> Himal Subedi</span>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+      <a href="https://github.com/himalsubedi4471" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/himal-subedi-249886353" target="_blank" rel="noopener">LinkedIn</a>
+    </nav>
   </div>
 </footer>
 

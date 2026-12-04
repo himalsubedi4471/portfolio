@@ -6,56 +6,49 @@
 <title>OG card — Himal Subedi</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html, body { width: 1200px; height: 630px; overflow: hidden; }
   body {
-    background: #0B0B0C;
-    color: #F3EFE6;
-    font-family: "Bricolage Grotesque", system-ui, sans-serif;
+    background: #F6F3EC;
+    color: #1A1714;
+    font-family: "IBM Plex Sans", sans-serif;
     display: flex; flex-direction: column; justify-content: space-between;
-    padding: 62px 68px 54px;
+    padding: 54px 64px 48px;
     position: relative;
   }
-  .glow {
-    position: absolute; width: 620px; height: 620px; border-radius: 50%;
-    background: radial-gradient(circle, rgba(216,255,87,.22), rgba(216,255,87,0) 68%);
-    top: -220px; right: -140px;
-  }
-  .glow.two { background: radial-gradient(circle, rgba(255,122,69,.18), rgba(255,122,69,0) 66%); top: auto; bottom: -300px; left: -180px; right: auto; }
-  .top { display: flex; align-items: center; justify-content: space-between; position: relative; }
-  .brand { display: flex; align-items: center; gap: 14px; font-family: "JetBrains Mono", monospace; font-size: 20px; letter-spacing: .04em; color: #CFCABF; }
-  .mark { width: 44px; height: 44px; border-radius: 12px; background: #D8FF57; color: #0B0B0C; display: grid; place-items: center; font-weight: 700; font-size: 26px; }
-  .loc { font-family: "JetBrains Mono", monospace; font-size: 17px; letter-spacing: .12em; text-transform: uppercase; color: #9C978D; }
-  h1 { font-size: 104px; line-height: .92; letter-spacing: -.045em; font-weight: 600; position: relative; }
-  h1 em { font-family: "Instrument Serif", Georgia, serif; font-style: italic; color: #D8FF57; font-weight: 400; letter-spacing: -.02em; }
-  .outline { color: transparent; -webkit-text-stroke: 2px rgba(243,239,230,.55); }
-  .sub { margin-top: 26px; font-size: 25px; line-height: 1.4; color: #B6B1A7; max-width: 760px; position: relative; }
-  .bottom { display: flex; align-items: center; justify-content: space-between; position: relative; }
-  .role { font-family: "JetBrains Mono", monospace; font-size: 18px; letter-spacing: .1em; text-transform: uppercase; color: #D8FF57; }
-  .url { font-family: "JetBrains Mono", monospace; font-size: 18px; color: #6B665D; }
-  .pill { position: relative; display: inline-flex; align-items: center; gap: 10px; font-family: "JetBrains Mono", monospace; font-size: 15px; letter-spacing: .08em; text-transform: uppercase; color: #0B0B0C; background: #D8FF57; padding: 9px 16px; border-radius: 999px; margin-bottom: 26px; }
-  .pill i { width: 8px; height: 8px; border-radius: 50%; background: #0B0B0C; }
+  .rule { height: 1px; background: #D7D0C1; }
+  .rule.ink { background: #1A1714; }
+  .top { display: flex; align-items: flex-start; justify-content: space-between; padding-bottom: 18px; border-bottom: 1px solid #1A1714; }
+  .brand { font-family: "Newsreader", Georgia, serif; font-size: 26px; letter-spacing: -.01em; line-height: 1.1; }
+  .brand small { display: block; font-family: "IBM Plex Mono", monospace; font-size: 12px; letter-spacing: .08em; color: #7C7466; margin-top: 5px; }
+  .loc { font-family: "IBM Plex Mono", monospace; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: #7C7466; text-align: right; line-height: 1.7; }
+  .mid { padding: 34px 0 0; }
+  h1 { font-family: "Newsreader", Georgia, serif; font-weight: 500; font-size: 92px; line-height: .98; letter-spacing: -.028em; }
+  .sub { font-family: "Newsreader", Georgia, serif; font-size: 30px; line-height: 1.25; color: #4A4338; margin-top: 16px; max-width: 720px; }
+  .accent { display: inline-block; width: 46px; height: 4px; background: #9C3F27; margin-bottom: 22px; }
+  .bottom { display: flex; align-items: flex-end; justify-content: space-between; padding-top: 18px; border-top: 1px solid #D7D0C1; }
+  .meta { font-family: "IBM Plex Mono", monospace; font-size: 14px; letter-spacing: .04em; color: #4A4338; line-height: 1.7; }
+  .meta span { color: #7C7466; }
+  .mail { font-family: "IBM Plex Sans", sans-serif; font-size: 17px; color: #1A1714; border-bottom: 1px solid #1A1714; padding-bottom: 2px; }
 </style>
 </head>
 <body>
-  <div class="glow"></div>
-  <div class="glow two"></div>
-
   <div class="top">
-    <div class="brand"><span class="mark">H</span> himalsubedi.vercel.app</div>
-    <div class="loc">Kathmandu, Nepal</div>
+    <div class="brand">Himal Subedi<small>himalsubedi.vercel.app</small></div>
+    <div class="loc">Kathmandu, Nepal<br>Flutter · Spring Boot</div>
   </div>
 
-  <div>
-    <div class="pill"><i></i> Available for work</div>
-    <h1>Himal Subedi<br>builds <em>mobile &amp; web</em><br><span class="outline">products end to end.</span></h1>
+  <div class="mid">
+    <div class="accent"></div>
+    <h1>Flutter apps,<br>and the backend<br>behind them.</h1>
+    <p class="sub">Full stack developer in Kathmandu. Mobile, REST APIs and secure server-side systems.</p>
   </div>
 
   <div class="bottom">
-    <div class="sub">Flutter &amp; full stack developer — cross-platform apps,<br>REST APIs and secure backend systems.</div>
-    <div class="url">himalsubedi4471@gmail.com</div>
+    <div class="meta"><span>Selected work</span> &nbsp;Kritim Guru · Hamro Ghar Sewa · QrCode Master</div>
+    <div class="mail">himalsubedi4471@gmail.com</div>
   </div>
 </body>
 </html>

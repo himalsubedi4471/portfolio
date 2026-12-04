@@ -8,7 +8,7 @@
 <meta name="author" content="Himal Subedi">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://himalsubedi.vercel.app/about.html">
-<meta name="theme-color" content="#0B0B0C">
+<meta name="theme-color" content="#F6F3EC">
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Himal Subedi">
 <meta property="og:locale" content="en_US">
@@ -44,213 +44,189 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter+Tight:wght@300..600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
 
-<header class="nav">
-  <div class="shell">
-    <div class="nav-inner">
-      <a class="brand" href="index.html"><span class="brand-mark">H</span> Himal.dev</a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="index.html">Home</a>
-        <a href="about.html" aria-current="page">About</a>
-        <a href="projects.html">Projects</a>
-        <a href="contact.html">Contact</a>
-      </nav>
-      <div class="nav-right">
-        <a class="nav-cta" href="contact.html">Let's talk</a>
-        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span></button>
-      </div>
-    </div>
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-name">Himal Subedi</span>
+      <span class="brand-loc">Kathmandu, Nepal</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="about.html" aria-current="page">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span></button>
   </div>
 </header>
 
-<div class="mobile-menu" id="mobileMenu">
-  <a href="index.html"><i>01</i> Home</a>
-  <a href="about.html"><i>02</i> About</a>
-  <a href="projects.html"><i>03</i> Projects</a>
-  <a href="contact.html"><i>04</i> Contact</a>
-  <div class="mm-foot">Kathmandu, Nepal · himalsubedi4471@gmail.com</div>
-</div>
+<nav class="mobile-nav" id="mobileMenu" aria-label="Mobile">
+  <div class="shell">
+    <a href="index.html">Home <span>01</span></a>
+    <a href="about.html">About <span>02</span></a>
+    <a href="projects.html">Projects <span>03</span></a>
+    <a href="contact.html">Contact <span>04</span></a>
+    <div class="mobile-foot">himalsubedi4471@gmail.com</div>
+  </div>
+</nav>
 
 <main>
 
   <section class="page-head">
     <div class="shell">
-      <div class="eyebrow reveal">About me</div>
-      <h1 class="reveal d1">A developer who ships <em>end to end.</em></h1>
-      <p class="ph-sub reveal d2">Mobile apps, backend services and the secure plumbing in between — designed, built and deployed by the same pair of hands.</p>
-      <div class="ph-meta reveal d3">
-        <span class="pill">Kathmandu, Nepal</span>
-        <span class="pill">Flutter · Spring Boot</span>
-        <span class="pill">Open to work</span>
+      <p class="kicker">About</p>
+      <h1>Himal Subedi</h1>
+      <p class="standfirst">Flutter and full-stack developer at Kritim Mind Technologies, working out of Jorpati, Kathmandu.</p>
+      <div class="page-meta">
+        <span>Flutter · Spring Boot</span>
+        <span>BCA, Aadim National College</span>
+        <span>Open to work</span>
       </div>
     </div>
   </section>
 
-  <!-- ============ BIO ============ -->
+  <section class="section section--tight">
+    <div class="shell">
+      <div class="split">
+        <div class="prose">
+          <p class="lead">I build the mobile app and the backend it talks to, which means fewer handoffs and fewer things lost between them.</p>
+          <p>I work with Flutter on the client and Spring Boot, Java and MySQL on the server. Day to day that means designing REST APIs, implementing JWT authentication and role-based access control, and keeping the database schema honest as the product grows.</p>
+          <p>I care about clean architecture as much as clean code: readable structure, sensible boundaries, and an interface that doesn't make people think about the software. What I like about this work is turning an idea into something reliable — an app that feels fast, a backend that holds under load, and a product someone uses without noticing it.</p>
+          <p>Outside work I run machine-learning experiments and keep up with data structures and algorithms. Both are habits more than achievements.</p>
+          <p class="split-link">
+            <a class="link-strong" href="projects.html">See the projects <span aria-hidden="true">→</span></a>
+            &nbsp;&nbsp;
+            <a class="link-plain" href="assets/photo.jpg" download="himal-subedi.jpg">Download photo</a>
+          </p>
+        </div>
+
+        <dl class="defs">
+          <div class="def"><dt>Nationality</dt><dd>Nepalese</dd></div>
+          <div class="def"><dt>Location</dt><dd>Jorpati, Kathmandu</dd></div>
+          <div class="def"><dt>Born</dt><dd>1 January 2005</dd></div>
+          <div class="def"><dt>Phone</dt><dd><a href="tel:+9779746233634">+977 9746233634</a></dd></div>
+          <div class="def"><dt>Email</dt><dd><a href="mailto:himalsubedi4471@gmail.com">himalsubedi4471@gmail.com</a></dd></div>
+          <div class="def"><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/himal-subedi-249886353" target="_blank" rel="noopener">Himal Subedi ↗</a></dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
   <section class="section">
-    <div class="shell about-split">
-      <div class="about-copy reveal">
-        <p class="big-lead" style="color:var(--cream)">I'm a Flutter &amp; full stack developer with hands-on experience building scalable mobile and web applications.</p>
-        <p style="color:var(--muted)">I work with Flutter, Spring Boot, Java and modern web technologies. Day to day that means designing RESTful APIs, implementing secure authentication systems, and building role-based access control mechanisms for real-world, production-grade products.</p>
-        <p style="color:var(--muted)">I care about clean architecture as much as clean code — thoughtful database design, readable structure and Agile workflows are things I bring to every project. What drives me is turning an idea into a smooth, reliable experience: an app that feels fast, a backend that doesn't break under pressure, and a product that genuinely makes someone's day easier.</p>
-        <p style="color:var(--muted)">Outside of shipping features, I explore machine learning experiments and sharpen my understanding of data structures &amp; algorithms — because good engineering is a habit, not a one-time effort.</p>
-        <div class="hero-actions" style="margin-top:28px">
-          <a class="btn btn-lime" href="projects.html">See the work
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-          <a class="btn btn-ghost" href="assets/photo.jpg" download="himal-subedi.jpg">Photo</a>
-        </div>
-      </div>
-
-      <aside class="fact-card reveal d1" style="background:var(--ink-2);border-color:var(--line)">
-        <div class="fc-head" style="color:var(--muted);border-bottom-color:var(--line)"><span>Details</span><span>2026</span></div>
-        <ul class="fact-list">
-          <li style="border-bottom-color:var(--line)"><span style="color:var(--muted)">Nationality</span><span style="color:var(--cream)">Nepalese</span></li>
-          <li style="border-bottom-color:var(--line)"><span style="color:var(--muted)">Location</span><span style="color:var(--cream)">Jorpati, Kathmandu</span></li>
-          <li style="border-bottom-color:var(--line)"><span style="color:var(--muted)">Date of birth</span><span style="color:var(--cream)">01 Jan 2005</span></li>
-          <li style="border-bottom-color:var(--line)"><span style="color:var(--muted)">Phone</span><span style="color:var(--cream)">+977 9746233634</span></li>
-          <li style="border-bottom-color:var(--line)"><span style="color:var(--muted)">Email</span><span><a href="mailto:himalsubedi4471@gmail.com" style="color:var(--cream)">himalsubedi4471@gmail.com</a></span></li>
-          <li style="border-bottom-color:transparent"><span style="color:var(--muted)">LinkedIn</span><span><a href="https://www.linkedin.com/in/himal-subedi-249886353" target="_blank" rel="noopener" style="color:var(--cream)">Himal Subedi ↗</a></span></li>
-        </ul>
-      </aside>
-    </div>
-  </section>
-
-  <!-- ============ EXPERIENCE ============ -->
-  <section class="section" style="padding-top:0">
     <div class="shell">
-      <div class="section-head reveal">
-        <div class="sh-text">
-          <div class="eyebrow">Career</div>
-          <h2>Work <em>experience.</em></h2>
+      <div class="section-head">
+        <div>
+          <span class="section-num">01</span>
+          <h2>Experience</h2>
         </div>
-        <span class="sh-side">01 role · still going</span>
+        <p class="section-note">One role so far, and it is still the current one.</p>
       </div>
 
-      <div class="timeline reveal">
-        <article class="tl-item">
-          <div class="tl-head">
-            <span class="tl-company">Kritim Mind Technologies</span>
-            <span class="tl-period">Jun 2025 — Present</span>
-          </div>
-          <div class="tl-role">Mobile Application Developer</div>
-          <div class="tl-loc">Kathmandu, Nepal · <a href="https://kritimmind.com" target="_blank" rel="noopener">kritimmind.com ↗</a></div>
-          <ul class="tl-points">
-            <li>Developed and maintained mobile and web applications using Flutter, Spring Boot, Java and modern frontend technologies.</li>
-            <li>Designed and implemented RESTful APIs for mobile and web-based systems.</li>
-            <li>Built secure authentication and authorization systems using JWT and role-based access control (RBAC).</li>
-            <li>Collaborated with cross-functional teams to deliver scalable software solutions and improve application performance.</li>
-            <li>Participated in database design, API integration, debugging and deployment activities.</li>
-            <li>Maintained source code with Git and followed structured, Agile development workflows.</li>
-            <li>Contributed to UI/UX improvements and performance optimization across multiple live projects.</li>
+      <div class="entry">
+        <div class="entry-when">
+          Jun 2025 — Present
+          <span class="entry-org">Kritim Mind Technologies</span>
+        </div>
+        <div>
+          <h3>Mobile Application Developer</h3>
+          <p class="entry-loc">Kathmandu, Nepal · <a href="https://kritimmind.com" target="_blank" rel="noopener">kritimmind.com ↗</a></p>
+          <ul>
+            <li>Develop and maintain mobile and web applications in Flutter, Spring Boot, Java and modern frontend tooling.</li>
+            <li>Design and implement RESTful APIs for mobile and web clients.</li>
+            <li>Build authentication and authorization with JWT and role-based access control.</li>
+            <li>Work with cross-functional teams on delivery, performance and interface improvements across live projects.</li>
+            <li>Contribute to database design, API integration, debugging and deployment.</li>
+            <li>Keep source in Git and follow an Agile workflow.</li>
           </ul>
-        </article>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- ============ SKILLS ============ -->
-  <section class="section theme-light">
+  <section class="band section">
     <div class="shell">
-      <div class="section-head reveal">
-        <div class="sh-text">
-          <div class="eyebrow">Toolbox</div>
-          <h2>The stack I <em>reach for.</em></h2>
+      <div class="section-head" style="border-bottom-color:var(--rule)">
+        <div>
+          <span class="section-num">02</span>
+          <h2>Stack</h2>
         </div>
-        <span class="sh-side">04 groups</span>
+        <p class="section-note">What I actually use, not everything I have read about.</p>
       </div>
 
-      <div class="skill-grid">
-        <div class="skill-card reveal">
-          <h4><span>Languages</span><b>01</b></h4>
-          <div class="chips">
-            <span>Java</span><span>Python</span><span>Dart (Flutter)</span><span>R</span>
-          </div>
+      <dl class="stack">
+        <div class="stack-row">
+          <dt>Languages</dt>
+          <dd>Java<span class="sep">/</span>Python<span class="sep">/</span>Dart<span class="sep">/</span>R<span class="sep">/</span>SQL</dd>
         </div>
-        <div class="skill-card reveal d1">
-          <h4><span>Frameworks &amp; backend</span><b>02</b></h4>
-          <div class="chips">
-            <span>Spring Boot</span><span>Spring MVC</span><span>Spring Data</span><span>Spring Security</span><span>Spring AOP</span><span>Spring Cloud</span>
-          </div>
+        <div class="stack-row">
+          <dt>Frameworks</dt>
+          <dd>Flutter<span class="sep">/</span>Spring Boot<span class="sep">/</span>Spring MVC<span class="sep">/</span>Spring Data<span class="sep">/</span>Spring Security<span class="sep">/</span>Django</dd>
         </div>
-        <div class="skill-card reveal">
-          <h4><span>Database &amp; cloud</span><b>03</b></h4>
-          <div class="chips">
-            <span>MySQL</span><span>Firestore</span><span>Firebase Auth</span><span>Firebase Storage</span><span>Realtime Database</span>
-          </div>
+        <div class="stack-row">
+          <dt>Data</dt>
+          <dd>MySQL<span class="sep">/</span>Firestore<span class="sep">/</span>Firebase Auth<span class="sep">/</span>Realtime Database</dd>
         </div>
-        <div class="skill-card reveal d1">
-          <h4><span>Tools &amp; practices</span><b>04</b></h4>
-          <div class="chips">
-            <span>Git</span><span>GitHub</span><span>Postman</span><span>REST APIs</span><span>OOP</span><span>DSA</span>
-          </div>
+        <div class="stack-row">
+          <dt>Tools</dt>
+          <dd>Git<span class="sep">/</span>GitHub<span class="sep">/</span>Postman<span class="sep">/</span>Gunicorn<span class="sep">/</span>REST APIs</dd>
         </div>
-      </div>
+      </dl>
     </div>
   </section>
 
-  <!-- ============ EDUCATION & LANGUAGES ============ -->
-  <section class="section theme-light" style="padding-top:0;border-top:1px solid rgba(11,11,12,.1)">
+  <section class="section">
     <div class="shell">
-      <div class="section-head reveal">
-        <div class="sh-text">
-          <div class="eyebrow">Background</div>
-          <h2>Education &amp; <em>languages.</em></h2>
+      <div class="section-head">
+        <div>
+          <span class="section-num">03</span>
+          <h2>Education &amp; languages</h2>
+        </div>
+        <p class="section-note">Kathmandu, 2021 to now.</p>
+      </div>
+
+      <div class="edu-row">
+        <span class="edu-when">Current</span>
+        <div>
+          <div class="edu-deg">Bachelor of Computer Application (BCA)</div>
+          <div class="edu-school">Aadim National College, Kathmandu · <a href="https://aadimcollege.edu.np/" target="_blank" rel="noopener">aadimcollege.edu.np</a></div>
+        </div>
+      </div>
+      <div class="edu-row">
+        <span class="edu-when">2021 — 2023</span>
+        <div>
+          <div class="edu-deg">+2 Science</div>
+          <div class="edu-school">Aadim National College, Kathmandu · <a href="https://aadimcollege.edu.np/" target="_blank" rel="noopener">aadimcollege.edu.np</a></div>
         </div>
       </div>
 
-      <div class="edu-grid">
-        <div class="reveal">
-          <div class="edu-item">
-            <div>
-              <div class="edu-deg">Bachelor of Computer Application (BCA)</div>
-              <div class="edu-school">Aadim National College · Kathmandu, Nepal — <a href="https://aadimcollege.edu.np/" target="_blank" rel="noopener">aadimcollege.edu.np</a></div>
-            </div>
-            <span class="edu-year">Current</span>
-          </div>
-          <div class="edu-item">
-            <div>
-              <div class="edu-deg">+2 Science</div>
-              <div class="edu-school">Aadim National College · Kathmandu, Nepal — <a href="https://aadimcollege.edu.np/" target="_blank" rel="noopener">aadimcollege.edu.np</a></div>
-            </div>
-            <span class="edu-year">2021 — 2023</span>
-          </div>
-        </div>
-
-        <div class="lang-card reveal d1">
-          <div class="lang-row">
-            <div class="lr-top"><span>Nepali</span><span>Mother tongue</span></div>
-            <div class="bar"><i data-w="100"></i></div>
-          </div>
-          <div class="lang-row">
-            <div class="lr-top"><span>English</span><span>Professional</span></div>
-            <div class="bar"><i data-w="85"></i></div>
-          </div>
-          <div class="lang-row">
-            <div class="lr-top"><span>Hindi</span><span>Fluent</span></div>
-            <div class="bar"><i data-w="90"></i></div>
-          </div>
-        </div>
-      </div>
+      <dl class="defs" style="margin-top:36px">
+        <div class="def"><dt>Nepali</dt><dd>Native</dd></div>
+        <div class="def"><dt>Hindi</dt><dd>Fluent</dd></div>
+        <div class="def"><dt>English</dt><dd>Professional working proficiency</dd></div>
+      </dl>
     </div>
   </section>
 
-  <section class="cta-band">
-    <div class="shell cta-grid">
-      <div class="reveal">
-        <h2>Sound like a fit? <em>Let's talk.</em></h2>
-        <p>I'm open to Flutter, full-stack and backend roles — full time, contract or collaboration.</p>
+  <section class="band-ink">
+    <div class="shell band-grid">
+      <div>
+        <h2>Hiring, or just curious how something was built?</h2>
+        <p>I'm happy to talk through a role, a project, or a decision I made on one of these.</p>
       </div>
-      <div class="cta-actions reveal d1">
-        <a class="cta-mail" href="mailto:himalsubedi4471@gmail.com">himalsubedi4471@gmail.com</a>
-        <a class="btn btn-ink" href="contact.html">Contact page
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
-        </a>
-        <span class="cta-note">Kathmandu, NPT · UTC +5:45</span>
+      <div>
+        <div class="band-actions">
+          <a class="band-mail" href="mailto:himalsubedi4471@gmail.com">himalsubedi4471@gmail.com</a>
+          <div class="band-links">
+            <a href="contact.html">Contact page</a>
+            <a href="projects.html">Projects</a>
+          </div>
+          <span class="band-note">Kathmandu, NPT · UTC +5:45</span>
+        </div>
       </div>
     </div>
   </section>
@@ -258,21 +234,15 @@
 </main>
 
 <footer class="footer">
-  <div class="shell">
-    <div class="footer-top">
-      <a class="brand" href="index.html"><span class="brand-mark">H</span> Himal.dev</a>
-      <nav class="footer-links" aria-label="Footer">
-        <a href="about.html">About</a>
-        <a href="projects.html">Projects</a>
-        <a href="contact.html">Contact</a>
-        <a href="https://github.com/himalsubedi4471" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.linkedin.com/in/himal-subedi-249886353" target="_blank" rel="noopener">LinkedIn</a>
-      </nav>
-    </div>
-    <div class="footer-bottom">
-      <span>© <span data-year>2026</span> Himal Subedi. Built by hand.</span>
-      <span class="fb-status"><i></i> Open to opportunities</span>
-    </div>
+  <div class="shell footer-inner">
+    <span class="footer-copy">© <span data-year>2026</span> Himal Subedi</span>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+      <a href="https://github.com/himalsubedi4471" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/himal-subedi-249886353" target="_blank" rel="noopener">LinkedIn</a>
+    </nav>
   </div>
 </footer>
 
