@@ -1,0 +1,67 @@
+[
+  {
+    "id": "project-sahayatri",
+    "source": "projects.html",
+    "text": "Sahayatri is a ride-sharing app Himal Subedi built with Flutter and Dart. Riders request a trip, get matched to a driver, and the app handles the ride through to drop-off."
+  },
+  {
+    "id": "project-kritim-guru",
+    "source": "projects.html",
+    "text": "Kritim Guru is an entrance preparation platform Himal Subedi worked on, built with Flutter and Spring Boot. Students take mock tests and track performance, instructors publish material, and admins manage it all."
+  },
+  {
+    "id": "project-hamro-ghar-sewa",
+    "source": "projects.html",
+    "text": "Hamro Ghar Sewa is a home service booking platform built with Flutter, Spring Boot and MySQL. It connects customers with verified providers for services from cleaning to repairs. Himal Subedi worked on the booking flow, provider onboarding and service categorisation."
+  },
+  {
+    "id": "project-kritim-mind-website",
+    "source": "projects.html",
+    "text": "The Kritim Mind website is the company's web presence and content management system, which Himal Subedi worked on. It uses Spring Boot services and REST APIs with a responsive frontend, so the site can be updated without a rebuild."
+  },
+  {
+    "id": "project-qrcode-master",
+    "source": "projects.html",
+    "text": "QrCode Master is an app Himal Subedi built for generating and scanning QR codes. It runs on Android, iOS, web and desktop from a single Flutter codebase."
+  },
+  {
+    "id": "project-lung-cancer-predictor",
+    "source": "projects.html",
+    "text": "The lung cancer risk predictor is a Django app Himal Subedi built with Python and scikit-learn. Users enter symptom and lifestyle data and get a risk estimate from a trained classification model."
+  },
+  {
+    "id": "experience",
+    "source": "about.html",
+    "text": "Himal Subedi has worked as a Mobile Application Developer at Kritim Mind Technologies in Kathmandu since June 2025, using Flutter, Spring Boot and Java. The work includes REST APIs, JWT authentication, role-based access control, database design and deployment."
+  },
+  {
+    "id": "skills",
+    "source": "about.html",
+    "text": "Himal Subedi's skills: the programming languages Java, Python, Dart, R and SQL; the frameworks Flutter, Spring Boot, Spring MVC, Spring Data, Spring Security and Django; the databases and services MySQL, Firestore, Firebase Auth and Realtime Database; and the tools Git, GitHub, Postman and Gunicorn."
+  },
+  {
+    "id": "education",
+    "source": "about.html",
+    "text": "Himal Subedi is currently studying for a Bachelor of Computer Application (BCA) at Aadim National College, Kathmandu, and completed +2 Science there from 2021 to 2023."
+  },
+  {
+    "id": "languages-spoken",
+    "source": "about.html",
+    "text": "Himal Subedi speaks Nepali as a native language, fluent Hindi, and English at professional working proficiency."
+  },
+  {
+    "id": "how-himal-works",
+    "source": "about.html",
+    "text": "Himal Subedi builds both the mobile app and the backend it talks to, which means fewer handoffs. Himal cares about clean architecture, readable code and interfaces that are easy to use."
+  },
+  {
+    "id": "availability",
+    "source": "contact.html",
+    "text": "Himal Subedi is open to full-time and contract work. Email himalsubedi4471@gmail.com is the most reliable way to get in touch, and replies come within a day."
+  },
+  {
+    "id": "phone-and-location",
+    "source": "contact.html",
+    "text": "Himal Subedi is based in Jorpati, Kathmandu, Nepal (UTC +5:45). The phone number is +977 9746233634, best used for time-sensitive matters."
+  }
+]
