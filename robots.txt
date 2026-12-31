@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /og.html
 
-Sitemap: https://portfolio-himal-team.vercel.app/sitemap.xml
+Sitemap: https://himalsubedi.vercel.app/sitemap.xml
